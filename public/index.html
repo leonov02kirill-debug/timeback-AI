@@ -1,1 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TimeBack AI — Оживи воспоминания</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>TimeBack AI</h1>
+    <p>Верни цвет своим воспоминаниям</p>
+  </header>
 
+  <main>
+    <section class="hero">
+      <h2>Прошлое снова оживает</h2>
+      <p>Загрузи старую фотографию и открой её заново.</p>
+
+      <div class="upload-box">
+        <label for="photo">Выбрать фотографию</label>
+        <input type="file" id="photo" accept="image/*">
+
+        <div id="preview"></div>
+
+        <button id="colorize" disabled>Раскрасить фото</button>
+        <p id="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 TimeBack AI</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
