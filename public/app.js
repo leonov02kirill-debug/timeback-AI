@@ -37,7 +37,7 @@ colorizeBtn.addEventListener("click", async () => {
     const formData = new FormData();
     formData.append("photo", selectedFile);
 
-    const response = await fetch("/api/colorize", {
+    const response = await fetch("/api/process", {
       method: "POST",
       body: formData
     });
